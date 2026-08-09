@@ -2,6 +2,9 @@
    Design System — Frontend Developer Portfolio
    Colors, typography and shared components used on every page.
    ============================================================ */
+* {
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
 
 :root{
   --primary:#115E59;
@@ -472,7 +475,14 @@ footer a:hover{color:#fff;}
 html{overflow-x:hidden;}
 body{overflow-x:hidden;}
 img{max-width:100%; height:auto;}
-
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
 @media (max-width:1180px){
   .wrap{padding:0 26px;}
   .cta-band{padding:48px !important;}
